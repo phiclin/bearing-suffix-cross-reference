@@ -1,0 +1,21 @@
+{
+  "standards": ["ISO 15", "ISO 492", "ISO 5753"],
+  "seals_and_shields": [
+    { "code": "Z / ZZ / 2Z", "type": "Stamped steel shield (non-contact)", "notes": "Low friction, higher limiting speed" },
+    { "code": "2RS / 2RS1 / LLU", "type": "Contact elastomer seal (NBR/FKM)", "notes": "Superior dust and moisture retention" },
+    { "code": "2RZ / LLB", "type": "Low-friction non-contact labyrinth seal", "notes": "Balanced speed and sealing" }
+  ],
+  "radial_clearance": [
+    { "code": "C2", "meaning": "Tighter than normal (CN)", "use_case": "Low noise, minimal radial play" },
+    { "code": "CN", "meaning": "Normal radial internal clearance", "use_case": "Standard ambient industrial machinery" },
+    { "code": "C3", "meaning": "Greater than normal", "use_case": "Electric motors, press fits, thermal expansion" },
+    { "code": "C4", "meaning": "Greater than C3", "use_case": "High-temperature, heavy interference fits" }
+  ],
+  "precision_classes": [
+    { "code": "P0 / ABEC-1", "meaning": "Standard ISO 492 normal tolerance" },
+    { "code": "P6 / ABEC-3", "meaning": "Improved running accuracy for motors/fans" },
+    { "code": "P5 / ABEC-5", "meaning": "Precision spindles and high-speed drives" },
+    { "code": "P4 / ABEC-7", "meaning": "Super-precision CNC machine tool spindles" }
+  ],
+  "interactive_decoder": "https://www.jmpbearings.com/tools/cross-reference"
+}
